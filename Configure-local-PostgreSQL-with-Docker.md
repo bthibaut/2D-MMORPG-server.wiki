@@ -8,7 +8,7 @@ In this example, we will keep the default database *postgres* and the default us
 Pull the image:
 - _docker pull postgres_
 
-Launch a basic PostgreSQL instance:
+Launch a basic PostgreSQL instance, and expose its port to the local port 5432:
 - _docker run --name some-postgres -p 5432:5432 -e POSTGRES_PASSWORD=mysecretpassword -d postgres_
 
 Go to the PostgreSQL CLI:
